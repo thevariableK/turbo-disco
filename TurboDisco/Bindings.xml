@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="TURBODISCO_SUMMON" header="TURBODISCO" category="ADDONS">
+		TurboDisco_Summon()
+	</Binding>
+</Bindings>
